@@ -1,4 +1,4 @@
-print("Hello, Git!")
+print("Hello from main")
 print("This is my first Git practice.")
 print("I am learning version control.")
 print("Feature branch line")
