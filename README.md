@@ -8,3 +8,5 @@ This repository is created to learn Git practically.
 - Staging files
 - Committing changes
 - Checking Git history
+- Practising git push
+- Practising git pull
